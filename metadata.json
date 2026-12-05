@@ -1,0 +1,6 @@
+{
+  "name": "PH3406 Basic Quantum Mechanics — Interactive Notebook",
+  "description": "Interactive lecture notes, step-by-step mathematical derivations, and live SymPy/NumPy verification solvers for Chapter 1: Basic Quantum Mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
