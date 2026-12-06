@@ -1,0 +1,160 @@
+# AI-Use Log — PH3406 Open Quantum Systems Interactive Notebooks
+
+- **Course / Project:** PH3406 *Open Quantum Systems* — Interactive Web Notebooks ("Faculty as Builder" Exemplar)
+- **Instructor / Author:** Dr. Koh Teck Seng (School of Physical and Mathematical Sciences, Nanyang Technological University, Singapore)
+- **Repository:** `https://github.com/kts-physics/PH3406-Open-Quantum-Systems`
+- **AI Environment:** Google AI Studio Build (coding agent)
+- **Format Note:** Formatted to match the **7-part template** in [`STUDENT_PROJECT.md`](./STUDENT_PROJECT.md), with color-coded $\textcolor{#2563EB}{\textbf{[Human]}}$ (blue) and $\textcolor{#EA580C}{\textbf{[AI]}}$ (orange) responsibility labels on every line and a **Human audit** sign-off. Earlier phases list exact session order where per-minute timestamps were not recorded; later phases include exact timestamps. All physics derivations, conventions, figures, references, and pedagogical choices originate from the instructor's authored lecture note PDFs (`0`–`6`).
+
+---
+
+## Source Materials Provided by the Instructor
+
+- `0_Front_Matter_62b012f3.pdf` — Cover Page, Edition Colophon (Version 4, Jan 2026), Table of Contents, and Foreword
+- `1_Basic_Quantum_Mechanics_0e3f3949.pdf` — Chapter 1: Basic Quantum Mechanics
+- `2_Entanglement_ce924c29.pdf` — Chapter 2: Entanglement
+- `3_Density_Matrix_Formalism_f8f9f050.pdf` — Chapter 3: Density Matrix Formalism
+- `4_Decoherence_d651f0a5.pdf` — Chapter 4: Decoherence
+- `5_Quantum_Operations_Formalism_351b8dec.pdf` — Chapter 5: Quantum Operations Formalism
+- `6_Master_Equation_Formalism_e35fab56.pdf` — Chapter 6: Master Equation Formalism
+- `NTU_logo_497172a3.jpeg` — Institutional masthead logo
+
+---
+
+## 2026-12-05 (Phase 1), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Build interactive browser-based notebooks for Chapters 1 and 2 from the instructor's lecture note PDFs, with KaTeX math rendering, client-side Python verification (`SymPy`/`NumPy` via Pyodide), source PDF viewing, and interactive physics labs.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Core React/TypeScript application, `MathText` (KaTeX), `PdfViewer`, `pyodide-worker.js`, `ch1` and `ch2` data modules, and interactive simulations (`BlochSphereLab`, `SternGerlachLab`, `RabiPlotter`, `BellChshLab`).  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Reviewed rendered chapters and labs in the browser preview against Chapters 1–2 source PDFs; AI also executed `tsc --noEmit`, Vite build, and Python verification scripts.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — accepted (as initial foundation; later audited for omitted figures and pedagogical tuning in Phase 6).  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Three figures in Chapter 1 and four figures in Chapter 2 were initially omitted from the web notebook units; `BellChshLab` initially showed the $\langle S\rangle_{\mathrm{QM}}(\theta)$ curve immediately rather than prompting students to derive it first (caught and fixed in Phase 6).  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Inspected rendered notebooks and simulations in preview; confirmed mathematical fidelity with source PDFs while flagging figure coverage and active-learning improvements for follow-up.
+
+---
+
+## 2026-12-05 (Phase 2), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — *"Make the chapter 3 notebook"* from `3_Density_Matrix_Formalism_f8f9f050.pdf`.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Structured Chapter 3 units (`ch3`), worked examples, end-of-chapter problems, `SymPy`/`NumPy` verification cells (purity, von Neumann entropy, partial trace), and source PDF page mappings.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Reviewed Chapter 3 equations, worked examples, and PDF links against `3_Density_Matrix_Formalism_f8f9f050.pdf`; AI ran `tsc --noEmit` and Vite build checks.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — accepted (with end-of-chapter References later backfilled during the Phase 5 audit).  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — End-of-chapter **References** section from the PDF was omitted until audited in Phase 5.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Audited Chapter 3 units against the lecture PDF and verified density-matrix derivations and PDF page mappings.
+
+---
+
+## 2026-12-05 (Phase 3), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Highlight definition boxes in a distinct color frame, and build the Chapter 4 notebook from `4_Decoherence_d651f0a5.pdf`.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Distinct colored callout framing for definitions in `LectureRenderer` and initial Chapter 4 notebook module (`ch4`) covering decoherence, einselection, and central-spin models.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Inspected rendered Chapter 4 units directly against `4_Decoherence_d651f0a5.pdf` and tested the **Source PDF** button in the browser.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — modified in Phase 4 after instructor review caught conceptual labeling, PDF offset, and missing figure issues.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — AI over-applied `"Definition"` box framing to conceptual principles (Bohr's correspondence/complementarity principles and the Measurement Problem), configured the Chapter 4 PDF mapping incorrectly, and omitted Figures 4.1–4.6.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Reviewed live Chapter 4 rendering and identified all three issues (conceptual misclassification, broken Source PDF link, and missing figures) for immediate correction.
+
+---
+
+## 2026-12-05 (Phase 4), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Remove definition framing/labels from Bohr's correspondence and complementarity principles (not definitions) and keep box framing without `"Definition"` labels on the Measurement Problem; fix the broken Chapter 4 **Source PDF** viewer mapping; extract and insert missing Figures 4.1–4.6.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Updated `LectureRenderer` and `ch4` callout classifications, corrected Chapter 4 PDF page offset mapping, and extracted/embedded `fig-4-1` through `fig-4-6`.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Inspected rendered Chapter 4 pages in preview and verified the Source PDF button opened Chapter 4 cleanly; AI ran `tsc --noEmit` + Vite build.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — accepted: conceptual classifications, figures, and PDF links matched the source PDF.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Nothing found after the Phase 4 revisions.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Confirmed that Bohr's principles, Measurement Problem framing, Figures 4.1–4.6, and Source PDF navigation now match the instructor's notes.
+
+---
+
+## 2026-12-05 (Phase 5), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Build Chapter 5 from `5_Quantum_Operations_Formalism_351b8dec.pdf` including all figures, and audit all earlier chapters to restore any omitted end-of-chapter **References** sections.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Chapter 5 notebook module (`ch5`) with CPTP maps, Kraus operators, noisy channels, tomography, Figures 5.1–5.9, and restored References sections across Chapters 1–4.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Checked Chapter 5 figures, equations, and References sections across Chapters 1–5 against the source PDFs; AI ran `tsc --noEmit` + Vite build.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — accepted.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Nothing found in Chapter 5; this audit resolved the missing References from Phases 1–3.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Verified completeness of Figures 5.1–5.9 and bibliographic references across Chapters 1–5.
+
+---
+
+## 2026-12-05 (Phase 6), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Audit Chapters 1 and 2 for omitted figures and confirm each with the instructor before adding; revise `BellChshLab` so students calculate $\langle S\rangle_{\mathrm{QM}}(\theta)$ independently before revealing the plot, with progressive hints.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Embedded Chapter 1 Figs. 1.1–1.3 and approved Chapter 2 Figs. 2.1, 2.2, 2.3, and 2.5 (explicitly excluding Fig. 2.4 static CHSH plot); updated `BellChshLab` with a hidden-by-default plot, show/hide toggle, student calculation prompt, and three-stage expandable hints per state.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Reviewed the omitted-figure list item by item, approved specific figures while excluding Fig. 2.4, and tested `BellChshLab` hint/plot toggling; AI ran `tsc --noEmit` + Vite build.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — accepted: excluding Fig. 2.4 and hiding the interactive curve until toggled preserved active-learning pedagogy.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Nothing found after the audit and instructor approval step.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Verified that students cannot see the $\langle S\rangle_{\mathrm{QM}}(\theta)$ plot prematurely and that every included figure serves the intended pedagogical purpose.
+
+---
+
+## 2026-12-05 (Phase 7), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — *"Now work on chapter 6"* using `6_Master_Equation_Formalism_e35fab56.pdf`.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Chapter 6 notebook module (`ch6`: GKSL Lindblad master equation, Wiener–Khinchin–Einstein theorem, canonical open-system models, Figures 6.1–6.5, References, end-of-chapter problems, and `SymPy`/`NumPy` verification cells).  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Reviewed Chapter 6 derivations, figures, and PDF page offsets against `6_Master_Equation_Formalism_e35fab56.pdf`; AI ran `tsc --noEmit` + Vite build.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — accepted.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Nothing found.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Checked Lindblad derivations, Figures 6.1–6.5, and end-of-chapter problems against the Chapter 6 PDF.
+
+---
+
+## 2026-12-05 (Phase 8), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Build Front Matter from `0_Front_Matter_62b012f3.pdf` (Cover Page, Table of Contents, Foreword) with **no computation** panels; initially include an editable Foreword, then lock it down as static once confirmed.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — `ch0` data module (`noComputation: true`), `FrontMatterCover`, `FrontMatterContents` (interactive section navigation), PDF-extracted cover/galaxy art, and initially `EditableForeword` (`localStorage`), later replaced by read-only `ForewordView`.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Reviewed Cover/Contents/Foreword rendering and verbatim Foreword text (`4 Jan 2024`), then verified removal of editing UI and verification tabs on `ch0`; AI ran `tsc --noEmit` + Vite build.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — modified then accepted: temporary `EditableForeword` component was removed once the Foreword text was finalized.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Nothing found; editing feature was cleanly pruned after fulfilling its temporary review purpose.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Confirmed final Foreword wording and verified that Front Matter displays cleanly with zero computation controls.
+
+---
+
+## 2026-12-05 (Phase 9), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Demonstrate whether Reveal.js slides could be built from the lecture notes/notebooks via a small 2-slide Chapter 2 teaser.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Local `reveal.js` setup with `/public/slides/ch2-teaser.html` (KaTeX math, Chapter 2 figures, fragments, speaker notes, inline CHSH plot) and `RevealTeaserModal.tsx`.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Previewed the 2-slide Reveal.js teaser to evaluate suitability for course teaching; AI verified script loading and `tsc --noEmit` + Vite build.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — rejected (after inspection): instructor confirmed existing course slides were already prepared and requested full removal; deleted `public/slides/`, `RevealTeaserModal.tsx`, UI triggers, and `reveal.js` dependency.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Initial script path pointed to a non-existent `vendor/katex/contrib/` subpath and `new Reveal(...)` did not expose `.slide()`/`.on()` as expected until switched to `Reveal.initialize(...)`; resolved prior to removal.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Decided not to keep Reveal.js slides in the notebook app and confirmed complete removal of all temporary files and dependencies.
+
+---
+
+## 2026-12-05 (Phase 10), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Explain GitHub push behavior and client-side Pyodide hosting; configure the repository (`kts-physics/PH3406-Open-Quantum-Systems`) for GitHub Pages and debug failed GitHub Actions builds.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — `src/lib/assetUrl.ts` (`BASE_URL`-aware image/PDF/worker paths), `vite.config.ts` `VITE_BASE_PATH` support, and `.github/workflows/deploy.yml` configured with Node 24 actions and `npm install --legacy-peer-deps`.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Pushed commits to GitHub, updated repo visibility and GitHub Pages settings, and tested live workflow runs; AI reproduced `npm install` failure with `--dry-run` and verified subpath build (`VITE_BASE_PATH=/PH3406-Open-Quantum-Systems/ npx vite build`).  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — modified twice after CI failures, then accepted.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Two CI errors occurred before stabilization: (1) initial workflow actions (`checkout@v4`, `setup-node@v4`) triggered GitHub's Node 20 runner deprecation failure (fixed by upgrading to `@v5`/`@v6` and `node-version: 24`); (2) `npm install` exited with code `1` due to an `ERESOLVE` optional peer conflict between `esbuild@^0.25.0` and `vite@8.4.1` (fixed with `--legacy-peer-deps`, since the workspace uses `bun.lock` with no `package-lock.json`). Also clarified that GitHub Free requires switching the repo from `Private` to `Public` for Pages.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Verified actual GitHub Actions error logs against the proposed workflow fixes and confirmed repository visibility and GitHub Pages settings.
+
+---
+
+## 2026-12-05 17:11 (Phase 11), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Create a standalone AI-use log outside the interactive notebooks, plus a repository `README.md` and a student-facing `STUDENT_PROJECT.md` guide (`Week 8–14`, `40%` weight, ~20 students) supporting both **Google AI Studio + GitHub** (`@e.ntu.edu.sg`) and **Google Colab** (`@gmail.com`), expanded direct/indirect Open Quantum Systems examples, and MC make-up policy (guided by two uploaded PDFs).  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Created `/AI_USE_LOG.md`, `/README.md`, and `/STUDENT_PROJECT.md` in the repository root.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Requested full display of `STUDENT_PROJECT.md` and reviewed every section against course constraints and the two source PDFs; AI ran `compile_applet` + `lint_applet` (`tsc --noEmit`).  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — accepted as initial draft, then refined in Phases 12–13 upon instructor review.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Nothing technically broken, though instructor review in Phases 12–13 identified policy clarifications and wording improvements needed for student release.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Read the full generated `STUDENT_PROJECT.md` text and verified rubric points, dual-track setup, MC make-up rules, and separation from the hosted notebook app.
+
+---
+
+## 2026-12-05 17:53 (Phase 12), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Rename `2. Learning Goals` in `STUDENT_PROJECT.md` to `2. Intended Learning Goals` with a subtext stating they are not assessment items and outcomes vary by project; generalize the Open Quantum Systems goals; add token-usage timeout warnings and token estimates for both tracks.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Updated Section 2 (`Intended Learning Goals` + non-assessment disclaimer + broadened conceptual/verification goals) and added a `Token Usage, Timeouts & Practical Estimates` comparison table and mitigation habits in Section 4 of `STUDENT_PROJECT.md`.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Reviewed updated intended learning goals and track token estimates against expected student workflows across both direct and indirect project topics.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — accepted.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Previous course-theme goals assumed every project builds a density-matrix numerical solver ($\operatorname{Tr}(\rho)=1$, Hermiticity, positivity), which was too narrow for indirect projects such as literature knowledge-tree builders.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Confirmed that the disclaimer clearly separates intended learning goals from assessment criteria and that Track A vs. Track B token estimates realistically reflect expected usage.
+
+---
+
+## 2026-12-05 18:01–18:21 (Phase 13), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Add the course Assessment Overview to `README.md` (Midterm 1 Week 7, Midterm 2 Week 13, Weekly Quizzes Weeks 2–12 best 10 of 11, Project Weeks 8–14, no final exam), clarify lack of NTU API keys, public repo requirement for free GitHub Pages, AI-assisted log maintenance, and correct the lab data policy (`PH3406` is not a teaching lab, while **Dr Xue Kai's NMR lab facilities** are a teaching lab whose data may be public by default unless research fellows specify otherwise).  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Updated `README.md` Assessment Overview and `STUDENT_PROJECT.md` Sections 4 and 6 across three quick iterations.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Checked assessment weights across `README.md` and `STUDENT_PROJECT.md` (catching an initial `20%` typo and confirming `40%`) and reviewed lab data wording line-by-line.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — modified during review, then accepted.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Two errors were caught and resolved during iteration: (1) initial `20%` project weight typo caused `README.md` (80% total) to disagree with `STUDENT_PROJECT.md` (40%); (2) an intermediate AI edit mistakenly wrote *"Because PH3406 is a teaching lab"*, which the instructor corrected to accurately name **Dr Xue Kai's NMR teaching lab facilities**.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Verified that `README.md` weights sum to `100%` (`20+20+20+40`) and that lab-facility attribution accurately reflects NTU course arrangements.
+
+---
+
+## 2026-12-05 18:25–18:36 (Phase 14), Google AI Studio Build (coding agent)
+**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Reformat `AI_USE_LOG.md` to match the `STUDENT_PROJECT.md` template, explicitly state whether **Human** or **AI** is responsible for each line, include a **`Human audit`** line item, and color-code the `Human` and `AI` labels in both files.  
+**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — Updated Section 6 of `/STUDENT_PROJECT.md` to a **7-part** color-coded template using GitHub/Colab-compatible `\textcolor` tags (Blue for **Human**, Orange for **AI**) plus `Human audit`, and updated all entries in `/AI_USE_LOG.md` to match.  
+**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Verified alignment between the template in `STUDENT_PROJECT.md` and every phase entry in `AI_USE_LOG.md`, ensuring clean Markdown syntax and no fabricated audit claims.  
+**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — accepted.  
+**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Earlier template did not separate Human vs. AI accountability line-by-line, lacked an explicit `Human audit` sign-off, and lacked color coding for quick scanning on GitHub.  
+**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — Reviewed the color-coded 7-part template and verified that each phase's audit statement accurately reflects actual instructor reviews performed across Phases 1–14.
