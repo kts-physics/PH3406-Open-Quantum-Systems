@@ -47,7 +47,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — accepted (as initial foundation; later audited for omitted figures and pedagogical tuning in Phase 6).  
 **What was wrong** ![Human/AI][human-ai] — Three figures in Chapter 1 and four figures in Chapter 2 were initially omitted from the web notebook units; `BellChshLab` initially showed the `⟨S⟩_QM(θ)` curve immediately rather than prompting students to derive it first (caught and fixed in Phase 6).  
 **Human audit** ![Human][human] — Inspected rendered notebooks and simulations in preview; confirmed mathematical fidelity with source PDFs while flagging figure coverage and active-learning improvements for follow-up.  
-**Carbon footprint** ![Human/AI][human-ai] — ~650k input + ~140k output tokens → **~85.7 Wh**, **~34.3 g CO₂e** *(≈ 4.8 full smartphone charges, boiling ~820 mL of water, or driving ~190 m in a petrol car)*.
+**Carbon footprint** ![AI][ai] — ~650k input + ~140k output tokens → **~85.7 Wh**, **~34.3 g CO₂e** *(≈ 4.8 full smartphone charges, boiling ~820 mL of water, or driving ~190 m in a petrol car)*.
 
 ---
 
@@ -58,7 +58,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — accepted (with end-of-chapter References later backfilled during the Phase 5 audit).  
 **What was wrong** ![Human/AI][human-ai] — End-of-chapter **References** section from the PDF was omitted until audited in Phase 5.  
 **Human audit** ![Human][human] — Audited Chapter 3 units against the lecture PDF and verified density-matrix derivations and PDF page mappings.  
-**Carbon footprint** ![Human/AI][human-ai] — ~160k input + ~35k output tokens → **~21.3 Wh**, **~8.5 g CO₂e** *(≈ 1.2 full smartphone charges, running a 10 W LED bulb for ~2.1 hrs, or driving ~47 m)*.
+**Carbon footprint** ![AI][ai] — ~160k input + ~35k output tokens → **~21.3 Wh**, **~8.5 g CO₂e** *(≈ 1.2 full smartphone charges, running a 10 W LED bulb for ~2.1 hrs, or driving ~47 m)*.
 
 ---
 
@@ -69,7 +69,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — modified in Phase 4 after instructor review caught conceptual labeling, PDF offset, and missing figure issues.  
 **What was wrong** ![Human/AI][human-ai] — AI over-applied `"Definition"` box framing to conceptual principles (Bohr's correspondence/complementarity principles and the Measurement Problem), configured the Chapter 4 PDF mapping incorrectly, and omitted Figures 4.1–4.6.  
 **Human audit** ![Human][human] — Reviewed live Chapter 4 rendering and identified all three issues (conceptual misclassification, broken Source PDF link, and missing figures) for immediate correction.  
-**Carbon footprint** ![Human/AI][human-ai] — ~190k input + ~40k output tokens → **~24.7 Wh**, **~9.9 g CO₂e** *(≈ 1.4 full smartphone charges, boiling ~235 mL of water, or driving ~55 m)*.
+**Carbon footprint** ![AI][ai] — ~190k input + ~40k output tokens → **~24.7 Wh**, **~9.9 g CO₂e** *(≈ 1.4 full smartphone charges, boiling ~235 mL of water, or driving ~55 m)*.
 
 ---
 
@@ -80,7 +80,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — accepted: conceptual classifications, figures, and PDF links matched the source PDF.  
 **What was wrong** ![Human/AI][human-ai] — Nothing found after the Phase 4 revisions.  
 **Human audit** ![Human][human] — Confirmed that Bohr's principles, Measurement Problem framing, Figures 4.1–4.6, and Source PDF navigation now match the instructor's notes.  
-**Carbon footprint** ![Human/AI][human-ai] — ~150k input + ~20k output tokens → **~15.5 Wh**, **~6.2 g CO₂e** *(≈ 0.86 of a smartphone charge, ~93 min of a 10 W LED bulb, or driving ~34 m)*.
+**Carbon footprint** ![AI][ai] — ~150k input + ~20k output tokens → **~15.5 Wh**, **~6.2 g CO₂e** *(≈ 0.86 of a smartphone charge, ~93 min of a 10 W LED bulb, or driving ~34 m)*.
 
 ---
 
@@ -91,7 +91,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — accepted.  
 **What was wrong** ![Human/AI][human-ai] — Nothing found in Chapter 5; this audit resolved the missing References from Phases 1–3.  
 **Human audit** ![Human][human] — Verified completeness of Figures 5.1–5.9 and bibliographic references across Chapters 1–5.  
-**Carbon footprint** ![Human/AI][human-ai] — ~260k input + ~55k output tokens → **~33.9 Wh**, **~13.6 g CO₂e** *(≈ 1.9 full smartphone charges, boiling ~320 mL of water, or driving ~75 m)*.
+**Carbon footprint** ![AI][ai] — ~260k input + ~55k output tokens → **~33.9 Wh**, **~13.6 g CO₂e** *(≈ 1.9 full smartphone charges, boiling ~320 mL of water, or driving ~75 m)*.
 
 ---
 
@@ -102,7 +102,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — accepted: excluding Fig. 2.4 and hiding the interactive curve until toggled preserved active-learning pedagogy.  
 **What was wrong** ![Human/AI][human-ai] — Nothing found after the audit and instructor approval step.  
 **Human audit** ![Human][human] — Verified that students cannot see the `⟨S⟩_QM(θ)` plot prematurely and that every included figure serves the intended pedagogical purpose.  
-**Carbon footprint** ![Human/AI][human-ai] — ~160k input + ~22k output tokens → **~16.8 Wh**, **~6.7 g CO₂e** *(≈ 0.93 of a smartphone charge, ~101 min of a 10 W LED bulb, or driving ~37 m)*.
+**Carbon footprint** ![AI][ai] — ~160k input + ~22k output tokens → **~16.8 Wh**, **~6.7 g CO₂e** *(≈ 0.93 of a smartphone charge, ~101 min of a 10 W LED bulb, or driving ~37 m)*.
 
 ---
 
@@ -113,7 +113,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — accepted.  
 **What was wrong** ![Human/AI][human-ai] — Nothing found.  
 **Human audit** ![Human][human] — Checked Lindblad derivations, Figures 6.1–6.5, and end-of-chapter problems against the Chapter 6 PDF.  
-**Carbon footprint** ![Human/AI][human-ai] — ~200k input + ~45k output tokens → **~27.0 Wh**, **~10.8 g CO₂e** *(≈ 1.5 full smartphone charges, boiling ~255 mL of water, or driving ~60 m)*.
+**Carbon footprint** ![AI][ai] — ~200k input + ~45k output tokens → **~27.0 Wh**, **~10.8 g CO₂e** *(≈ 1.5 full smartphone charges, boiling ~255 mL of water, or driving ~60 m)*.
 
 ---
 
@@ -124,7 +124,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — modified then accepted: temporary `EditableForeword` component was removed once the Foreword text was finalized.  
 **What was wrong** ![Human/AI][human-ai] — Nothing found; editing feature was cleanly pruned after fulfilling its temporary review purpose.  
 **Human audit** ![Human][human] — Confirmed final Foreword wording and verified that Front Matter displays cleanly with zero computation controls.  
-**Carbon footprint** ![Human/AI][human-ai] — ~160k input + ~25k output tokens → **~17.8 Wh**, **~7.1 g CO₂e** *(≈ 1.0 full smartphone charge, ~107 min of a 10 W LED bulb, or driving ~40 m)*.
+**Carbon footprint** ![AI][ai] — ~160k input + ~25k output tokens → **~17.8 Wh**, **~7.1 g CO₂e** *(≈ 1.0 full smartphone charge, ~107 min of a 10 W LED bulb, or driving ~40 m)*.
 
 ---
 
@@ -135,7 +135,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — rejected (after inspection): instructor confirmed existing course slides were already prepared and requested full removal; deleted `public/slides/`, `RevealTeaserModal.tsx`, UI triggers, and `reveal.js` dependency.  
 **What was wrong** ![Human/AI][human-ai] — Initial script path pointed to a non-existent `vendor/katex/contrib/` subpath and `new Reveal(...)` did not expose `.slide()`/`.on()` as expected until switched to `Reveal.initialize(...)`; resolved prior to removal.  
 **Human audit** ![Human][human] — Decided not to keep Reveal.js slides in the notebook app and confirmed complete removal of all temporary files and dependencies.  
-**Carbon footprint** ![Human/AI][human-ai] — ~130k input + ~20k output tokens → **~14.4 Wh**, **~5.8 g CO₂e** *(≈ 0.80 of a smartphone charge, ~86 min of a 10 W LED bulb, or driving ~32 m — even discarded experiments carry real energy cost)*.
+**Carbon footprint** ![AI][ai] — ~130k input + ~20k output tokens → **~14.4 Wh**, **~5.8 g CO₂e** *(≈ 0.80 of a smartphone charge, ~86 min of a 10 W LED bulb, or driving ~32 m — even discarded experiments carry real energy cost)*.
 
 ---
 
@@ -146,7 +146,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — modified twice after CI failures, then accepted.  
 **What was wrong** ![Human/AI][human-ai] — Two CI errors occurred before stabilization: (1) initial workflow actions (`checkout@v4`, `setup-node@v4`) triggered GitHub's Node 20 runner deprecation failure (fixed by upgrading to `@v5`/`@v6` and `node-version: 24`); (2) `npm install` exited with code `1` due to an `ERESOLVE` optional peer conflict between `esbuild@^0.25.0` and `vite@8.4.1` (fixed with `--legacy-peer-deps`, since the workspace uses `bun.lock` with no `package-lock.json`). Also clarified that GitHub Free requires switching the repo from `Private` to `Public` for Pages.  
 **Human audit** ![Human][human] — Verified actual GitHub Actions error logs against the proposed workflow fixes and confirmed repository visibility and GitHub Pages settings.  
-**Carbon footprint** ![Human/AI][human-ai] — ~150k input + ~18k output tokens → **~14.8 Wh**, **~5.9 g CO₂e** *(≈ 0.82 of a smartphone charge, ~89 min of a 10 W LED bulb, or driving ~33 m)*.
+**Carbon footprint** ![AI][ai] — ~150k input + ~18k output tokens → **~14.8 Wh**, **~5.9 g CO₂e** *(≈ 0.82 of a smartphone charge, ~89 min of a 10 W LED bulb, or driving ~33 m)*.
 
 ---
 
@@ -157,7 +157,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — accepted as initial draft, then refined in Phases 12–13 upon instructor review.  
 **What was wrong** ![Human/AI][human-ai] — Nothing technically broken, though instructor review in Phases 12–13 identified policy clarifications and wording improvements needed for student release.  
 **Human audit** ![Human][human] — Read the full generated `STUDENT_PROJECT.md` text and verified rubric points, dual-track setup, MC make-up rules, and separation from the hosted notebook app.  
-**Carbon footprint** ![Human/AI][human-ai] — ~140k input + ~25k output tokens → **~16.7 Wh**, **~6.7 g CO₂e** *(≈ 0.93 of a smartphone charge, ~100 min of a 10 W LED bulb, or driving ~37 m)*.
+**Carbon footprint** ![AI][ai] — ~140k input + ~25k output tokens → **~16.7 Wh**, **~6.7 g CO₂e** *(≈ 0.93 of a smartphone charge, ~100 min of a 10 W LED bulb, or driving ~37 m)*.
 
 ---
 
@@ -168,7 +168,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — accepted.  
 **What was wrong** ![Human/AI][human-ai] — Previous course-theme goals assumed every project builds a density-matrix numerical solver (`Tr(ρ) = 1`, Hermiticity, positivity), which was too narrow for indirect projects such as literature knowledge-tree builders.  
 **Human audit** ![Human][human] — Confirmed that the disclaimer clearly separates intended learning goals from assessment criteria and that Track A vs. Track B token estimates realistically reflect expected usage.  
-**Carbon footprint** ![Human/AI][human-ai] — ~35k input + ~6k output tokens → **~4.1 Wh**, **~1.6 g CO₂e** *(≈ 0.23 of a smartphone charge, ~24 min of a 10 W LED bulb, or driving ~9 m)*.
+**Carbon footprint** ![AI][ai] — ~35k input + ~6k output tokens → **~4.1 Wh**, **~1.6 g CO₂e** *(≈ 0.23 of a smartphone charge, ~24 min of a 10 W LED bulb, or driving ~9 m)*.
 
 ---
 
@@ -179,7 +179,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — modified during review, then accepted.  
 **What was wrong** ![Human/AI][human-ai] — Two errors were caught and resolved during iteration: (1) initial `20%` project weight typo caused `README.md` (80% total) to disagree with `STUDENT_PROJECT.md` (40%); (2) an intermediate AI edit mistakenly wrote *"Because PH3406 is a teaching lab"*, which the instructor corrected to accurately name **Dr Xue Kai's NMR teaching lab facilities**.  
 **Human audit** ![Human][human] — Verified that `README.md` weights sum to `100%` (`20+20+20+40`) and that lab-facility attribution accurately reflects NTU course arrangements.  
-**Carbon footprint** ![Human/AI][human-ai] — ~70k input + ~10k output tokens → **~7.5 Wh**, **~3.0 g CO₂e** *(≈ 0.42 of a smartphone charge, ~45 min of a 10 W LED bulb, or driving ~17 m)*.
+**Carbon footprint** ![AI][ai] — ~70k input + ~10k output tokens → **~7.5 Wh**, **~3.0 g CO₂e** *(≈ 0.42 of a smartphone charge, ~45 min of a 10 W LED bulb, or driving ~17 m)*.
 
 ---
 
@@ -190,7 +190,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — modified after preview and GitHub inspection, then accepted.  
 **What was wrong** ![Human/AI][human-ai] — (1) `\textcolor` relied on MathJax, which AI Studio's `.md` Preview pane does not run; (2) GitHub's MathJax strict macro allowlist rejected `\operatorname{Tr}(\rho)=1` in `STUDENT_PROJECT.md` and `AI_USE_LOG.md`.  
 **Human audit** ![Human][human] — Verified that `[Human]`, `[AI]`, and `[Human/AI]` badges render cleanly, `\mathrm{Tr}(\rho)=1` replaces every `\operatorname` occurrence, and Phase 1–14 audit statements accurately reflect instructor reviews.  
-**Carbon footprint** ![Human/AI][human-ai] — ~90k input + ~18k output tokens → **~11.4 Wh**, **~4.6 g CO₂e** *(≈ 0.63 of a smartphone charge, ~68 min of a 10 W LED bulb, or driving ~25 m)*.
+**Carbon footprint** ![AI][ai] — ~90k input + ~18k output tokens → **~11.4 Wh**, **~4.6 g CO₂e** *(≈ 0.63 of a smartphone charge, ~68 min of a 10 W LED bulb, or driving ~25 m)*.
 
 ---
 
@@ -201,7 +201,7 @@ Because AI coding tools do not report exact per-request electricity, water, or h
 **Outcome** ![Human][human] — accepted.  
 **What was wrong** ![Human/AI][human-ai] — Nothing found after verification; earlier log omitted environmental accounting completely.  
 **Human audit** ![Human][human] — Reviewed the motivation section for faithful reflection of the instructor's views on agency, social determinism, and AI harms, and checked carbon-estimation assumptions and arithmetic totals.  
-**Carbon footprint** ![Human/AI][human-ai] — ~60k input + ~15k output tokens → **~8.6 Wh**, **~3.5 g CO₂e** *(≈ 0.48 of a smartphone charge, ~52 min of a 10 W LED bulb, or driving ~19 m)*.
+**Carbon footprint** ![AI][ai] — ~60k input + ~15k output tokens → **~8.6 Wh**, **~3.5 g CO₂e** *(≈ 0.48 of a smartphone charge, ~52 min of a 10 W LED bulb, or driving ~19 m)*.
 
 ---
 

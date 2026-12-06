@@ -124,6 +124,7 @@ AI coding tools measure and throttle usage in **tokens** (~4 characters or ~0.75
 | **Typical single turn** | ~10k–40k+ input tokens; ~2k–8k output tokens per build step. | ~2k–10k input tokens; ~500–2.5k output tokens per turn. |
 | **Focused session (5–10 turns)** | ~100k–300k+ tokens | ~20k–100k tokens |
 | **Full project (Weeks 8–13)** | ~1M–3M+ tokens *(higher with large files or long debug loops)* | ~300k–1M tokens *(plus standard Colab idle-runtime timeouts)* |
+| **Est. carbon footprint (full project)** | **~105–310+ Wh (`~42–125+ g CO₂e`)** — ≈ 6–17+ smartphone charges *(operational inference only; see Section 6)* | **~35–115 Wh (`~14–46 g CO₂e`)** — ≈ 2–6 smartphone charges *(operational inference only; see Section 6)* |
 
 **Practical habits to avoid timeouts and wasted tokens:**
 - **Work in small, modular steps:** Ask for one component, function, or fix at a time rather than full-project rewrites (this also supports rubric behavior **B1**).
@@ -163,7 +164,7 @@ Each entry should include **8 parts**, explicitly color-coding ![Human][human], 
 - **Outcome** ![Human][human] — *Your* decision (`accepted`, `modified`, or `rejected`) and why.
 - **What was wrong** ![Human/AI][human-ai] — Any bug, physics error, or false claim caught (by you or a test), or `"Nothing found."`
 - **Human audit** ![Human][human] — *Your* sign-off confirming you personally inspected the generated code/outputs and verified every claim in this log entry (especially if an AI drafted the log).
-- **Carbon footprint** ![Human/AI][human-ai] — Estimated input/output tokens, operational electricity (Wh), emissions (g CO₂e), and an everyday comparison.
+- **Carbon footprint** ![AI][ai] — Estimated input/output tokens, operational electricity (Wh), emissions (g CO₂e), and an everyday comparison.
 
 ```markdown
 ## YYYY-MM-DD HH:MM, <Tool & Mode (e.g., AI Studio Build / Colab Gemini / Gemini Enterprise)>
@@ -173,7 +174,7 @@ Each entry should include **8 parts**, explicitly color-coding ![Human][human], 
 **Outcome** ![Human][human] — modified: reduced integration step size and added an automatic trace-conservation check in tests/.  
 **What was wrong** ![Human/AI][human-ai] — initial solver did not enforce trace preservation at large dt (caught by human check).  
 **Human audit** ![Human][human] — inspected the solver update line-by-line, confirmed decay-rate conventions match lecture notes, and verified this AI-drafted log entry against commit a1b2c3d.  
-**Carbon footprint** ![Human/AI][human-ai] — ~45k input + ~8k output tokens -> ~5.3 Wh, ~2.1 g CO2e (≈ 0.30 of a full smartphone charge, or running a 10 W LED bulb for ~32 min).
+**Carbon footprint** ![AI][ai] — ~45k input + ~8k output tokens -> ~5.3 Wh, ~2.1 g CO2e (≈ 0.30 of a full smartphone charge, or running a 10 W LED bulb for ~32 min).
 
 <!-- Put these three badge definitions once at the bottom of your AI_USE_LOG.md -->
 [human]: https://img.shields.io/badge/%5BHuman%5D-2563EB?style=flat-square
