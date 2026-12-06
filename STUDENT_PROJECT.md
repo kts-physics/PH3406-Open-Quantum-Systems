@@ -1,8 +1,23 @@
 # PH3406 Open Quantum Systems — "Student as Builder" Project Guide
 
 - **Weight:** 40% of final course grade (`100` points total)
-- **Format:** Individual project (**Weeks 8–13** build + **Week 14** oral presentation)
+- **Format:** Individual project (**Weeks 8–13** build + **Week 14** oral presentation & peer review)
 - **Faculty Exemplar:** [Live Notebooks](https://kts-physics.github.io/PH3406-Open-Quantum-Systems/) · [GitHub Repository (`README.md` & `AI_USE_LOG.md`)](https://github.com/kts-physics/PH3406-Open-Quantum-Systems)
+
+---
+
+## Why You Are Doing This Project
+
+Like you, I am actively exploring how to use AI while keeping **human agency** intact. Like many educators and researchers, I have been cautious about becoming overly reliant on AI, yet I also see its tremendous potential for creating, experimenting, and building real tools.
+
+In my view, technology functions as a **lever**—an idea rooted in social determinism: technology amplifies existing human intention and capacity rather than dictating them. If you are inclined to learn and know *how* to learn, technology (in whatever form) will amplify that intention and capacity. If you hand over your thinking to it, it amplifies passivity instead.
+
+Using AI responsibly also requires confronting its real ethical concerns and harms rather than ignoring them:
+- **Environmental damage:** Frontier AI infrastructure consumes significant land, water, and electricity.
+- **Intellectual property & labor:** Foundation models rely on large-scale training data with unresolved intellectual property theft concerns, alongside broader job displacement.
+- **Cognitive offloading, loss of agency & "neverskilling":** Outsourcing struggle too early can prevent learners from ever acquiring foundational technical and physical judgment in the first place.
+
+That is why this project pairs AI-assisted building with strict accountability: you verify every claim against independent checks, separate human from AI contributions in `AI_USE_LOG.md` (including estimating the carbon footprint of your AI usage), and defend your work live without AI.
 
 ---
 
@@ -42,12 +57,12 @@ The two examples below illustrate the intended scale and spirit (not required to
 | Aspect | Example 1: Web Visualization of Open-System Dynamics *(Direct)* | Example 2: Research Knowledge Tree from arXiv / Citation APIs *(Indirect)* |
 | :--- | :--- | :--- |
 | **Problem & personal stake** | Static figures of relaxation and dephasing make intuition hard; build an interactive web tool to explore and teach them. | Starting a literature review (e.g., on *spin qubits*, *exchange interaction*, or *non-Markovian dynamics*) and needing a map of which papers matter and how they connect. |
-| **What gets built** | A webpage with controls for relaxation time $T_1$, pure dephasing time $T_\phi$, and drive, showing the Bloch vector, population, and coherence plots via a Lindblad numerical solver (optionally fitting approved data). | A tool taking keywords and seed papers, collecting citation/reference links, scoring relevance, and rendering an interactive knowledge tree with depth and threshold controls. |
-| **Concept anchor** | The two-level Lindblad master equation with amplitude damping and pure dephasing, and $1/T_2 = 1/(2T_1) + 1/T_\phi$. Physics drives both the solver and the checks. | Judging relevance and grouping approaches requires field knowledge (e.g., Markovian vs. non-Markovian descriptions, spin-qubit decoherence mechanisms). Explicitly argued in the 1-page plan and relevance scoring. |
-| **Success criteria (in 1-page plan)** | Reproduces analytic population/coherence decay within stated tolerance; preserves $\operatorname{Tr}(\rho)=1$ and positivity; two classmates can use it unassisted in under 5 minutes. | For 3 pre-selected seed papers, the top 10 returned papers are judged relevant by you and a peer with course knowledge, and overlap with a recent review's reference list is reported. |
-| **Independent checks** | Analytic solutions and limiting cases (zero dissipation $\implies$ undamped precession); trace and positivity checked at every time step. | A hand-built reference tree from a review article compared against the tool's output; checks for missing links, duplicate arXiv versions, and generic high-citation papers dominating ranks. |
-| **Where AI output may go wrong** | Mixing up decay-rate conventions ($\gamma$ vs. $1/T_1$) or numerical integration errors breaking positivity. | Fabricated/incomplete citation metadata, misleading relevance scores, or violating API rate limits/terms of use (note: arXiv's raw search API does not supply citation graphs directly, so verify which metadata source provides links). |
-| **Strong Week 10 check-in** | *"The solver matches the analytic decay, and I can explain why coherence decays at rate $1/T_2$ rather than $1/T_1$."* | *"Here is the tree for one seed paper, the relevance metric I defined, and the review-article comparison I will test next."* |
+| **What gets built** | A webpage with controls for relaxation time `T₁`, pure dephasing time `T_φ`, and drive, showing the Bloch vector, population, and coherence plots via a Lindblad numerical solver (optionally fitting approved data). | A tool taking keywords and seed papers, collecting citation/reference links, scoring relevance, and rendering an interactive knowledge tree with depth and threshold controls. |
+| **Concept anchor** | The two-level Lindblad master equation with amplitude damping and pure dephasing, and `1/T₂ = 1/(2T₁) + 1/T_φ`. Physics drives both the solver and the checks. | Judging relevance and grouping approaches requires field knowledge (e.g., Markovian vs. non-Markovian descriptions, spin-qubit decoherence mechanisms). Explicitly argued in the 1-page plan and relevance scoring. |
+| **Success criteria (in 1-page plan)** | Reproduces analytic population/coherence decay within stated tolerance; preserves `Tr(ρ) = 1` and positivity; two classmates can use it unassisted in under 5 minutes. | For 3 pre-selected seed papers, the top 10 returned papers are judged relevant by you and a peer with course knowledge, and overlap with a recent review's reference list is reported. |
+| **Independent checks** | Analytic solutions and limiting cases (zero dissipation ⇒ undamped precession); trace and positivity checked at every time step. | A hand-built reference tree from a review article compared against the tool's output; checks for missing links, duplicate arXiv versions, and generic high-citation papers dominating ranks. |
+| **Where AI output may go wrong** | Mixing up decay-rate conventions (`γ` vs. `1/T₁`) or numerical integration errors breaking positivity. | Fabricated/incomplete citation metadata, misleading relevance scores, or violating API rate limits/terms of use (note: arXiv's raw search API does not supply citation graphs directly, so verify which metadata source provides links). |
+| **Strong Week 10 check-in** | *"The solver matches the analytic decay, and I can explain why coherence decays at rate `1/T₂` rather than `1/T₁`."* | *"Here is the tree for one seed paper, the relevance metric I defined, and the review-article comparison I will test next."* |
 
 ---
 
@@ -140,24 +155,52 @@ Update `AI_USE_LOG.md` for every session that changes your model or main code (a
 
 **Tip — Let Your AI Tool Help Maintain the Log:** You can explicitly task the AI assistant you are working with—either **Google AI Studio Build** or **Gemini inside Google Colab**—to draft or append entries to `AI_USE_LOG.md` at the end of a build step (e.g., *"Append an entry to `AI_USE_LOG.md` summarizing what we changed, the error we caught, and the check we ran"*). You remain responsible for reviewing and verifying every entry—especially what independent check you ran and why you accepted, modified, or rejected the output—since examiners will ask about specific entries live.
 
-Each entry should include **7 parts**, explicitly color-coding $\textcolor{#2563EB}{\textbf{Human}}$ vs. $\textcolor{#EA580C}{\textbf{AI}}$ responsibility on each line and ending with a **Human audit** *(GitHub strips inline HTML `style` attributes in Markdown, so the template uses GitHub/Colab-compatible `\textcolor` tags)*:
+Each entry should include **8 parts**, explicitly color-coding ![Human][human], ![AI][ai], and ![Human/AI][human-ai] responsibility on each line, ending with a **Human audit** and a **Carbon footprint** estimate *(Markdown has no native text-color syntax and GitHub strips inline HTML `style` attributes, so this template uses color-coded Shields.io badges that render on GitHub and standard Markdown previews)*:
 
-- **Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — What *you* asked the AI to do (goal, constraints, and prompt reference).
-- **Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — What the *AI* generated or modified (linked to commit/cell).
-- **Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — What independent test, analytic comparison, or sanity check *you* designed/verified (even if executed in sandbox).
-- **Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — *Your* decision (`accepted`, `modified`, or `rejected`) and why.
-- **What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — Any bug, physics error, or false claim caught (by you or a test), or `"Nothing found."`
-- **Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — *Your* sign-off confirming you personally inspected the generated code/outputs and verified every claim in this log entry (especially if an AI drafted the log).
+- **Asked for** ![Human][human] — What *you* asked the AI to do (goal, constraints, and prompt reference).
+- **Produced** ![AI][ai] — What the *AI* generated or modified (linked to commit/cell).
+- **Checked** ![Human][human] — What independent test, analytic comparison, or sanity check *you* designed/verified (even if executed in sandbox).
+- **Outcome** ![Human][human] — *Your* decision (`accepted`, `modified`, or `rejected`) and why.
+- **What was wrong** ![Human/AI][human-ai] — Any bug, physics error, or false claim caught (by you or a test), or `"Nothing found."`
+- **Human audit** ![Human][human] — *Your* sign-off confirming you personally inspected the generated code/outputs and verified every claim in this log entry (especially if an AI drafted the log).
+- **Carbon footprint** ![Human/AI][human-ai] — Estimated input/output tokens, operational electricity (Wh), emissions (g CO₂e), and an everyday comparison.
 
 ```markdown
 ## YYYY-MM-DD HH:MM, <Tool & Mode (e.g., AI Studio Build / Colab Gemini / Gemini Enterprise)>
-**Asked for** $\textcolor{#2563EB}{\textbf{[Human]}}$ — a function that evolves a two-level density matrix under amplitude damping (prompt saved in ai-sessions/YYYY-MM-DD.md).
-**Produced** $\textcolor{#EA580C}{\textbf{[AI]}}$ — solver function and population/coherence plot; see commit a1b2c3d.
-**Checked** $\textcolor{#2563EB}{\textbf{[Human]}}$ — compared excited-state population against analytic exp(-t/T1); matched, but Tr(rho) drifted at large step sizes.
-**Outcome** $\textcolor{#2563EB}{\textbf{[Human]}}$ — modified: reduced integration step size and added an automatic trace-conservation check in tests/.
-**What was wrong** $\textcolor{#2563EB}{\textbf{[Human]}}$ / $\textcolor{#EA580C}{\textbf{[AI]}}$ — initial solver did not enforce trace preservation at large dt (caught by human check).
-**Human audit** $\textcolor{#2563EB}{\textbf{[Human]}}$ — inspected the solver update line-by-line, confirmed decay-rate conventions match lecture notes, and verified this AI-drafted log entry against commit a1b2c3d.
+**Asked for** ![Human][human] — a function that evolves a two-level density matrix under amplitude damping (prompt saved in ai-sessions/YYYY-MM-DD.md).  
+**Produced** ![AI][ai] — solver function and population/coherence plot; see commit a1b2c3d.  
+**Checked** ![Human][human] — compared excited-state population against analytic exp(-t/T1); matched, but Tr(rho) drifted at large step sizes.  
+**Outcome** ![Human][human] — modified: reduced integration step size and added an automatic trace-conservation check in tests/.  
+**What was wrong** ![Human/AI][human-ai] — initial solver did not enforce trace preservation at large dt (caught by human check).  
+**Human audit** ![Human][human] — inspected the solver update line-by-line, confirmed decay-rate conventions match lecture notes, and verified this AI-drafted log entry against commit a1b2c3d.  
+**Carbon footprint** ![Human/AI][human-ai] — ~45k input + ~8k output tokens -> ~5.3 Wh, ~2.1 g CO2e (≈ 0.30 of a full smartphone charge, or running a 10 W LED bulb for ~32 min).
+
+<!-- Put these three badge definitions once at the bottom of your AI_USE_LOG.md -->
+[human]: https://img.shields.io/badge/%5BHuman%5D-2563EB?style=flat-square
+[ai]: https://img.shields.io/badge/%5BAI%5D-EA580C?style=flat-square
+[human-ai]: https://img.shields.io/badge/%5BHuman%2FAI%5D-0D9488?style=flat-square
 ```
+
+### Carbon Footprint Methodology & Final Project Total
+
+Because AI providers do not expose exact per-prompt power or water telemetry, use the transparent order-of-magnitude model below for every `AI_USE_LOG.md` entry, and **log a `## Final Project Carbon Footprint` summary at the bottom of `AI_USE_LOG.md` when submitting in Week 13**:
+
+1. **Estimate tokens:** Count or estimate thousands of input tokens (`N_in_k`, including re-sent conversation/file context) and output tokens (`N_out_k`). If your tool does not display token counts, use ~`4 characters ≈ 1 token` or the Track A/B turn estimates in Section 4.
+2. **Operational inference energy (Wh):**
+   `E_Wh = (0.05 × N_in_k + 0.30 × N_out_k) × 1.15`
+   *(Uses ~0.05 Wh per 1k prefill/input tokens, ~0.30 Wh per 1k sequential decode/output tokens for frontier-class models, and a hyperscale data-center PUE of `1.15`.)*
+3. **Emissions (g CO₂e):** Multiply energy by a representative global grid intensity of `400 g CO₂e/kWh` (`0.40 g/Wh`):
+   `Emissions (g CO₂e) = E_Wh × 0.40`
+4. **Everyday equivalents (pick one or more per entry):**
+   - **Full smartphone charge:** `~18 Wh` (`~7.2 g CO₂e`)
+   - **Boiling 1 L of water (electric kettle):** `~105 Wh` (`~42 g CO₂e`)
+   - **10 W LED bulb (1 hour):** `10 Wh` (`4.0 g CO₂e`)
+   - **Petrol car driving:** `~180 g CO₂e / km` (`~0.18 g CO₂e / meter`)
+5. **Scope & honesty note:** This covers **operational inference electricity only**. Amortized model training, hardware manufacturing, data-center land use, and cooling water consumption add real environmental costs not captured here—explicitly noting these limits aligns with rubric criterion **B5**.
+
+[human]: https://img.shields.io/badge/%5BHuman%5D-2563EB?style=flat-square
+[ai]: https://img.shields.io/badge/%5BAI%5D-EA580C?style=flat-square
+[human-ai]: https://img.shields.io/badge/%5BHuman%2FAI%5D-0D9488?style=flat-square
 
 ---
 
@@ -170,9 +213,9 @@ Each entry should include **7 parts**, explicitly color-coding $\textcolor{#2563
 | **10** | **Check-in 2** *(5 min, in-class)* | Show early prototype/notebook & independent verification plan | 5 |
 | **11** | **Progress Note** *(200–300 words)* | Written note citing specific GitHub commits & `AI_USE_LOG.md` entries | 3 |
 | **12** | **Check-in 3** *(5 min, in-class)* | Discuss a specific build decision & error/check from your Progress Note | 5 |
-| **13 (Start)** | **Final Submission** | Final deliverable/URL, full Git repo, `AI_USE_LOG.md`, Reflection ($\ge 3$ cited commits/logs) | 2, 3, 4 |
-| **13 (Mid–End)** | **Peer Review** *(2 projects reviewed)* | Run each assigned peer's build, ask $\ge 1$ question, submit scores & feedback (**no AI**) | 6 |
-| **14** | **Final Oral** *(15 min, 2 examiners)* | Live demo + parameter/case requests + Q&A (recorded; **no AI/online tools**) | 5 |
+| **13 (Start)** | **Final Submission** | Final deliverable/URL, full Git repo, `AI_USE_LOG.md` (with final carbon footprint), Reflection (≥ 3 cited commits/logs) | 2, 3, 4 |
+| **14 (Start of Week)** | **Final Oral** *(15 min, 2 examiners)* | Live demo + parameter/case requests + Q&A (recorded; **no AI/online tools**) | 5 |
+| **14 (End of Week)** | **Peer Review** *(2 projects reviewed)* | Run each assigned peer's build, ask ≥ 1 question, submit scores & feedback (**no AI**) | 6 |
 
 ### Important Rules
 - **Missed Check-Ins:** A missed check-in scores `0` unless excused with a valid **Medical Certificate (MC)**. If you miss a check-in on MC, you must **request an outside-class-hour make-up check-in** (conducted either **online or in-person**).
@@ -188,7 +231,7 @@ Each entry should include **7 parts**, explicitly color-coding $\textcolor{#2563
 | **1** | **Framing** | **5** | Strong (`5`): Specific personal problem, feasible scope, testable success criteria set before building, plus what would change your mind. Adequate (`3`), Weak (`1`), Missing (`0`). |
 | **2** | **Modeling & Concept Anchor** | **5** | Strong (`5`): Explicit model with justified assumptions and substantive open-quantum-systems concept anchor you can explain. Adequate (`3`), Weak (`1`), Missing (`0`). |
 | **3** | **Iterative Build, Verification & Interpretation** | **20** | Scored across **5 observable behaviors** (`4` High / `2` Med / `0` Low each) using repo history, `AI_USE_LOG.md`, Progress Note, and check-ins:<br>• **B1:** Directs build in steps with clear specifications<br>• **B2:** Checks against something independent (analytic limit, reference data, hand calc)<br>• **B3:** Catches and handles an error (documents wrong AI output or failed check and fix)<br>• **B4:** Revises model/design in response to evidence<br>• **B5:** Makes claims proportionate to evidence, stating limits and uncertainty |
-| **4** | **Reflection** | **10** | Strong (`10`): Honest personal reflection + cites $\ge 3$ specific commits or log entries with a balanced account of what AI contributed vs. what you did. Adequate (`6`), Weak (`3`), Missing (`0`). |
+| **4** | **Reflection** | **10** | Strong (`10`): Honest personal reflection + cites ≥ 3 specific commits or log entries with a balanced account of what AI contributed vs. what you did. Adequate (`6`), Weak (`3`), Missing (`0`). |
 | **5** | **Oral Assessment** | **40** | **In-class Check-ins (`10`):** Week 9 (`3`) + Week 10 (`3`) + Week 12 (`4`).<br>**Week 14 Final Oral (`30`, 15 min, 2 examiners averaged):** Explains design & assumptions (`8`), Live working demo (`10`), Handles live parameter requests & Q&A (`7`), Accurate account matching repo/log (`5`). |
 | **6** | **Peer Review** | **20** | **Reviews received (`12`):** Mean of 2 peer reviewers scoring Clarity (`1–4`), Reproducibility (`1–4`), Evidence (`1–4`) + written strength & concern.<br>**Reviews given (`8`):** `4` pts per review (`2` for running the peer's build + `2` for asking a meaningful question; `0` if neither). |
 | | **Total** | **100** | Contributes **40%** toward your final PH3406 grade. |

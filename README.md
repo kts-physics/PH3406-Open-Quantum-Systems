@@ -28,7 +28,7 @@ All symbolic (`SymPy`) and numerical (`NumPy`) verifications run **100% client-s
 - **Midterm 1 (20%):** Closed book, **Week 7**.
 - **Midterm 2 (20%):** Closed book, **Week 13**.
 - **Weekly Concept Quizzes (20%):** Closed book, running weekly from **Week 2 to Week 12**; your **best 10 out of 11** quiz scores count.
-- **Project — "Student as Builder" (40%):** Runs from **Week 8 to Week 13**, with an **oral presentation in Week 14** (see [`STUDENT_PROJECT.md`](./STUDENT_PROJECT.md)).
+- **Project — "Student as Builder" (40%):** Runs from **Week 8 to Week 13**, with **oral presentation (start of Week 14)** and **peer review (end of Week 14)** (see [`STUDENT_PROJECT.md`](./STUDENT_PROJECT.md)).
 
 ---
 
